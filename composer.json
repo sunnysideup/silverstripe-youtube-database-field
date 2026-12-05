@@ -22,6 +22,7 @@
     }
   ],
   "require": {
+    "php": "^8.4",
     "silverstripe/framework": "^6.0",
     "sunnysideup/youtubefield": "dev-main"
   },
