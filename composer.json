@@ -22,10 +22,10 @@
     }
   ],
   "require": {
-    "silverstripe/framework": "^4.0 || ^5.0",
-    "sunnysideup/youtubefield": "5.x-dev"
+    "silverstripe/framework": "^6.0",
+    "sunnysideup/youtubefield": "dev-main"
   },
-  "extra": [],
+  "extra": {},
   "autoload": {
     "psr-4": {
       "Sunnysideup\\YouTubeDatabaseField\\": "src/"
