@@ -23,7 +23,7 @@
   ],
   "require": {
     "silverstripe/framework": "^4.0 || ^5.0",
-    "sunnysideup/youtubefield": "5.x-dev"
+    "sunnysideup/youtubefield": "dev-main"
   },
   "extra": {},
   "autoload": {
